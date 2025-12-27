@@ -1,0 +1,16 @@
+Supabase
+
+Nombre del proyecto: putchiwayuu-ai
+
+Contraseña de la base de datos Supabase: HCEX1bR1TW5V90km
+
+Clave publica: sb_publishable_u-ZR6KPNAVJ7IDVknPm8jw_k_ySl-e7
+
+Claves secreta: sb_secret_BdZ4tUFO20SErROEAIHtNQ_zy3d5Blc
+
+URL del proyecto: https://btbsauncruqdrpamgysg.supabase.com
+
+
+Google AI Studio
+
+Claves de API: AIzaSyB60wL0CGHfOM9h2cmY84F_3tFeYChcZOM
